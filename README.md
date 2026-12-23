@@ -61,4 +61,4 @@ Open `india_sales_map.html` in a web browser to explore the city-wise sales dist
 The dataset is synthetic and intended for practice. Results should not be treated as actual market performance or real-world business evidence.
 
 ## Author
-Shaik Salma Begum
+Thiruveedhi Thanusree
